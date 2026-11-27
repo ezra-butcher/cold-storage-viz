@@ -160,6 +160,10 @@ cold-storage-viz/
     └── fitted.parquet
 ```
 
+## Credits
+
+Claude Sonnet 4.6, Claude Fable 5, and Claude Sonnet 5.5 were used in the development of this tool.
+
 ## License
 
 MIT
